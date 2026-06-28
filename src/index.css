@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-wood-100 text-bark-500 font-sans; overflow-x: hidden; }
+  ::selection { @apply bg-ember text-wood-50; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: rgba(44,30,18,.25); border-radius: 8px; }
+}
+
+@layer utilities {
+  .text-clamp-hero { font-size: clamp(54px, 8.5vw, 110px); }
+  .text-clamp-h2-lg { font-size: clamp(32px, 4.6vw, 56px); }
+  .text-clamp-h2 { font-size: clamp(30px, 4.4vw, 50px); }
+  .text-clamp-h2-sm { font-size: clamp(28px, 4vw, 44px); }
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+}
